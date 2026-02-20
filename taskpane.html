@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self' https:; img-src 'self' https: data:; style-src 'self' 'unsafe-inline' https:; script-src 'self' https: 'unsafe-inline'; connect-src 'self' https:;">
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Excel Cloud ChatBot</title>
+    <link rel="stylesheet" href="./styles.css"/>
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="title">Excel Cloud ChatBot</div>
+      <div class="sub">Ask questions, include selected cells, and get AI answers.</div>
+    </header>
+
+    <main class="wrap">
+      <section class="controls">
+        <button id="btnSelection" class="btn">Include selected cells</button>
+        <button id="btnClear" class="btn btn-ghost">Clear</button>
+      </section>
+
+      <section class="status">
+        <div id="selectionPreview" class="selectionPreview" aria-live="polite"></div>
+        <div id="error" class="error" aria-live="polite"></div>
+      </section>
+
+      <section id="chat" class="chat" aria-label="Chat messages"></section>
+
+      <form id="composer" class="composer">
+        <textarea id="prompt" rows="3" placeholder="Ask something about your sheet…"></textarea>
+        <button id="send" type="submit" class="btn btn-primary">Send</button>
+      </form>
+
+      <footer class="foot">
+        <small>
+          This add-in sends your message (and optional selection text) to your API endpoint.
+          Keep secrets on the server, not in the add-in.
+        </small>
+      </footer>
+    </main>
+
+    <script src="./taskpane.js"></script>
+  </body>
+</html>
