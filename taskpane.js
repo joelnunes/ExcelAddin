@@ -1,5 +1,5 @@
 /* global Office, Excel */
-const API_BASE = "__API_BASE_URL__"; // e.g. https://your-worker.yourname.workers.dev
+const API_BASE = "https://joelnunes.github.io/ExcelAddin/taskpane.html"; // e.g. https://your-worker.yourname.workers.dev
 
 let selectionText = "";
 const messages = [];
