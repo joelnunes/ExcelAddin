@@ -10,12 +10,12 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Excel Cloud ChatBot"/>
   <Description DefaultValue="Chat with AI inside Excel. Includes selected cells as context."/>
-  <IconUrl DefaultValue="__ADDIN_BASE_URL__/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="__ADDIN_BASE_URL__/assets/icon-80.png"/>
-  <SupportUrl DefaultValue="__ADDIN_BASE_URL__/support.html"/>
+  <IconUrl DefaultValue="https://joelnunes.github.io/ExcelAddin/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://joelnunes.github.io/ExcelAddin/assets/icon-80.png"/>
+  <SupportUrl DefaultValue="https://joelnunes.github.io/ExcelAddin/support.html"/>
   <AppDomains>
-    <AppDomain>__ADDIN_DOMAIN__</AppDomain>
-    <AppDomain>__API_DOMAIN__</AppDomain>
+    <AppDomain>https://joelnunes.github.io</AppDomain>
+    <AppDomain>https://icy-recipe-46c3.nunesjoel525.workers.dev/</AppDomain>
   </AppDomains>
 
   <Hosts>
@@ -23,7 +23,7 @@
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="__ADDIN_BASE_URL__/taskpane.html"/>
+    <SourceLocation DefaultValue="https://joelnunes.github.io/ExcelAddin/taskpane.html"/>
   </DefaultSettings>
 
   <Permissions>ReadWriteDocument</Permissions>
@@ -67,14 +67,14 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="__ADDIN_BASE_URL__/assets/icon-16.png"/>
-        <bt:Image id="Icon.32x32" DefaultValue="__ADDIN_BASE_URL__/assets/icon-32.png"/>
-        <bt:Image id="Icon.80x80" DefaultValue="__ADDIN_BASE_URL__/assets/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://joelnunes.github.io/ExcelAddin//assets/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://joelnunes.github.io/ExcelAddin/assets/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://joelnunes.github.io/ExcelAddin/assets/icon-80.png"/>
       </bt:Images>
 
       <bt:Urls>
-        <bt:Url id="Commands.Url" DefaultValue="__ADDIN_BASE_URL__/commands.html"/>
-        <bt:Url id="Taskpane.Url" DefaultValue="__ADDIN_BASE_URL__/taskpane.html"/>
+        <bt:Url id="Commands.Url" DefaultValue="https://joelnunes.github.io/ExcelAddin/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://joelnunes.github.io/ExcelAddin/taskpane.html"/>
       </bt:Urls>
 
       <bt:ShortStrings>
